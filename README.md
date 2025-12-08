@@ -2,9 +2,6 @@
 
 Reactfolio is a modern and customizable personal portfolio web template built using the popular React library. It provides an easy way for developers, designers, and creatives to showcase their work, skills, and achievements in a professiona and visually appealing way. With its responsive design and clean code, Reactfolio can be easily tailored to suit individual needs and preferences, making it an ideal choice for anyone looking to create a stunning online portfolio.
 
-<center>
-<img src="/me" alt="Reactfolio" />
-</center>
 
 Live demo here: <a href="/" target="_blank">reactfolio.tharindu.dev</a>
 
@@ -133,8 +130,8 @@ Directory: `/src/data/`
     	{
     		page: "home",
     		description:
-    			"I am a backend developer with expertise in Node.js. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies.",
-    		keywords: ["Tharindu", "Tharindu N", "Tharindu Nayanajith"],
+    			"I am a Frontend developer with expertise in React.js. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies.",
+    		keywords: ["Sindhu", "Sindhu T", "Sindhu Turadagi"],
     	},
     ];
     ```
