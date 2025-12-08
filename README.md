@@ -95,7 +95,7 @@ Directory: `/src/data/`
             						Content of article 1
             					</div>
             					<img
-            						src="https://picsum.photos/200/300"
+            						src="/me"
             						alt="random"
             						className="random-image"
             					/>
